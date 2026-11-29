@@ -23,7 +23,7 @@
     "lucide-react": "^0.511.0",
     "pdfjs-dist": "5.4.296",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0",
+    "react-dom": "^19.3.1",
     "react-markdown": "^10.1.0",
     "react-pdf": "^10.4.1",
     "react-router-dom": "^7.18.6",
@@ -38,7 +38,7 @@
     "@tailwindcss/typography": "^0.5.20",
     "@types/d3": "^7.4.3",
     "@types/react": "^19.0.1",
-    "@types/react-dom": "^19.0.2",
+    "@types/react-dom": "^19.3.0",
     "@vitest/ui": "^2.1.9",
     "jsdom": "^25.0.1",
     "vitest": "^2.1.9"

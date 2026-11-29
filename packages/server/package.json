@@ -19,7 +19,7 @@
     "@hono/node-server": "^1.19.9",
     "@hono/zod-validator": "^0.9.1",
     "@scholaraio-hub/shared": "workspace:*",
-    "ai": "^7.0.107",
+    "ai": "^7.0.183",
     "hono": "^4.12.1",
     "pino": "^10.1.0",
     "pino-pretty": "^13.1.3",
